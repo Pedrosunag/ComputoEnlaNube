@@ -1,0 +1,20 @@
+<script>
+    /*
+    1.Declare una variable llamada numero.
+    2.Crea  una funcion llamada sumarHasta que reciba un numerocomo parametro.
+    3.Dentro de la funcion use un bucle para sumar todos los numeros del 1 hasta el numero que recibe  por parametro.
+    4. La funcion debe regresar la suma total y mostrarla en consola
+    */
+   var numero = 10
+
+   function sumarHasta(n){
+        var suma = 0;
+        for (var i = 1; i <= n; i++){
+            suma += i;
+        }
+        return suma;
+   }
+
+   var resultado = sumarHasta(numero);
+   console.log("La suma de 1 hasta" + numero + "es" + resultado);
+</script>
